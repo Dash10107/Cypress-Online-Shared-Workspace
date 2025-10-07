@@ -1,54 +1,116 @@
-# Cypress - Online Editor
+# Cypress Online Shared Workspace
 
-🚀 **Introducing Cypress - Your Innovative Online Editor** 🚀
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![npm](https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=white)](https://www.npmjs.com/)
 
-I'm excited to share my latest project: **Cypress**, an innovative online editor designed to enhance your productivity and collaboration experience. In a world dominated by the MERN stack, it's crucial to explore and master diverse technologies. Cypress is built with **Next.js**, **Supabase PostgreSQL**, **Redis**, and **ShadCN-UI**, setting it apart from typical MERN applications.
+> **An innovative online editor that enhances productivity and collaboration, allowing users to create, manage, and share workspaces effortlessly in real time.**
 
-## Live Demo
+---
 
-Check out the live demo and experience these features in action: [Cypress Online Editor](https://cypress-online-shared-workspace.vercel.app/)
+## Tech Stack
+
+
+---
+
+## Table of Contents
+
+- [Features](#features)
+- [Demo](#demo)
+- [Getting Started](#getting-started)
+- [Usage](#usage)
+- [Contributing](#contributing)
+- [License](#license)
+- [Contact](#contact)
+
+---
 
 ## Features
 
-- **Sleek Dashboard**: Upon entering Cypress, you're greeted with an intuitive dashboard that makes navigation effortless.
-- **User-Friendly Authentication**: Signing up or logging in is a breeze, allowing you to get started right away.
-- **Custom Workspaces**: Create workspaces tailored to your needs. Whether you want to keep things private or share them with your team, Cypress has you covered.
-- **File Management**: Inside your workspaces, you can:
-  - Create
-  - Save
-  - Edit
-  - Delete
-  - Restore
-  - Rename files and folders
-- **Real-Time Collaboration**: In shared workspaces, add collaborators and see changes happen in real-time, thanks to socket integration. It's like working together in the same room, even if you're miles apart.
-- **Dark & Light Modes**: Switch between dark and light modes for a comfortable working environment at any time of day.
-- **Flexible Plans**: Choose from two plans to fit different needs:
-  - **Free Plan**: Create up to three folders.
-  - **Paid Plan**: Enjoy unlimited access.
-- **Secure Payments**: Upgrading your plan is seamless with secure payments handled through Stripe.
+- 🌐 Real-time collaborative editing
+- 📁 Workspace management (create, manage, share)
+- 💬 Seamless team collaboration
+- ⚡ Fast and modern TypeScript codebase
+- 🔒 Secure and reliable
+- 🎨 Intuitive and responsive UI
 
-## Why Cypress?
+---
 
-Cypress is more than just an editor; it's a tool designed to make your workflow smoother and your collaboration seamless. I can't wait for you all to try it out!
+## Demo
 
-## Website Tour
+> 🚧 **Demo coming soon!**  
+> Stay tuned for a live preview link or screenshots.
 
-Take a quick tour of the application: [Website Tour](https://github.com/Dash10107/Notion-Clone-in-Next/assets/97282628/7a4db6e2-ed5c-4bc7-8b9f-fec35cb19026)
+---
 
 ## Getting Started
 
 ### Prerequisites
 
-- Node.js (version >= 14.x)
-- A browser to access the online editor
+- [Node.js](https://nodejs.org/) (v16+ recommended)
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
 
 ### Installation
 
-If you want to run the project locally:
+Clone the repository:
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Dash10107/Cypress.git
-   cd Cypress
-   npm install
-   npm run dev
+```bash
+git clone https://github.com/Dash10107/Cypress-Online-Shared-Workspace.git
+cd Cypress-Online-Shared-Workspace
+```
+
+Install dependencies:
+
+```bash
+npm install
+# or
+yarn install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+```
+
+Open your browser and visit [http://localhost:3000](http://localhost:3000) (or the specified port).
+
+---
+
+## Usage
+
+- **Create a workspace:** Start a new project workspace and invite collaborators.
+- **Collaborate in real-time:** Edit files, share ideas, and make changes together instantly.
+- **Manage workspaces:** Organize, rename, or delete your workspaces as needed.
+- **Share links:** Share your workspace URL for others to join.
+
+---
+
+## Contributing
+
+We welcome contributions! Please read the [CONTRIBUTING.md](CONTRIBUTING.md) guide to get started.
+
+- Report bugs and suggest features via [GitHub Issues](https://github.com/Dash10107/Cypress-Online-Shared-Workspace/issues).
+- Fork the repo and submit pull requests for improvements.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+---
+
+## Contact
+
+- **Author:** [Dash10107](https://github.com/Dash10107)
+- **Repository:** [Cypress-Online-Shared-Workspace](https://github.com/Dash10107/Cypress-Online-Shared-Workspace)
+- **Issues:** [Report here](https://github.com/Dash10107/Cypress-Online-Shared-Workspace/issues)
+
+---
+
+> _Empowering collaboration, one workspace at a time._
